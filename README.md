@@ -1,4 +1,4 @@
-# 陈睿（Chen Rui）Bilibili 董事长 & CEO - 语录与观点Skill
+# 陈睿Skill（Chen Rui）Bilibili 董事长 & CEO - 语录与观点Skill
 
 > 📚 整理了B站董事长兼CEO陈睿自2011年加入B站以来在公开场合的所有重要语录和观点，涵盖内容观、用户观、社区观、创作者生态、商业观、视频化趋势、AI观、游戏业务等九大主题板块。
 
